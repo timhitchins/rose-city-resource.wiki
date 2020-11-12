@@ -1,4 +1,4 @@
-# Rose City Resource Online
+## Quick Start RCR:
 
 To start this application in development, clone the repository.
 
