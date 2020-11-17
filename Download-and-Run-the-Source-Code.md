@@ -40,6 +40,7 @@ The following environment variables are required by the python script:
 ```AIRTABLE_BASE_ID``` - the ID for the relevant Airtable database
 
 
+
 To run the stack in development after installs, change back to the root directory and run:
 
 ```
