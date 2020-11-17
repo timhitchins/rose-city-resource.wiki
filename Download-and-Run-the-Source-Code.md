@@ -26,12 +26,17 @@ To run the Python script (part of the ETL process) python 3 and the following mo
 (Please refer to platform-specific documentation to install Python 3 on your operating system)
 
 ```python -m pip install psycopg2```
+
 ```python -m pip install airtable-python-wrapper```
+
 ```python -m pip install pandas```
+
 ```python -m pip install geopy```
 
 The following environment variables are required by the python script:
+
 ```AIRTABLE_API_KEY``` - the API key for the Airtable account
+
 ```AIRTABLE_BASE_ID``` - the ID for the relevant Airtable database
 
 
