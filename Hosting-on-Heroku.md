@@ -1,1 +1,13 @@
-Under construction
+This application can be hosted on any suitable hosting service, though the original application is hosted on Heroku and the code is adjusted to accommodate the Heroku hosting environment. Slight adjustments may be required to host on a different platform.
+
+To begin, fork this application in GitHub and create a Heroku account and application.
+
+Then, configure Heroku to deploy the main branch automatically from GitHub to the Heroku app.
+
+Next, create and assign a postgres instance to the Heroku app hosting the application.
+
+Note that the database needs a one-time initialization. This is done by running the SQL script located in /config/create.sql. This script does NOT create the tables containing data, since those are created during the ETL process.
+
+There is currently no test data available to import into the database.
+
+This application contains an ETL feature that pulls in data from Airtables, and it does so in a way that is unique to Street Roots. Thus, the code for the ETL process will need to be adjusted to pull from a different set of Airtables or other source of data.
