@@ -10,4 +10,4 @@ Note that the database needs a one-time initialization. This is done by running 
 
 There is currently no test data available to import into the database.
 
-This application contains an ETL feature that pulls in data from Airtables, and it does so in a way that is unique to Street Roots. Thus, the code for the ETL process will need to be adjusted to pull from a different set of Airtables or other source of data.
+This application contains an ETL feature that pulls in data from Airtable tables, and it does so in a way that is unique to Street Roots. Thus, the code for the ETL process will need to be adjusted to pull from a different set of Airtable tables or other source of data.
