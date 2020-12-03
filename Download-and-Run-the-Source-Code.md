@@ -20,7 +20,7 @@ npm install
 
 Additionally, environment variables are required to run the server.
 
-```DATABASE_URL``` - the fully-qualified database connection string.
+```DATABASE_URL``` - the fully-qualified database connection string. Heroku automatically manages and creates an environment variable called DATABASE_URL for postgres which is subject to change at any time by Heroku. By reading this environment variable, the application will always have a valid connection string to the database. This means we need to use the DATABASE_URL environment variable rather than hard-coding the connection string. For local development using the Heroku database, the connection string will need to be copied to a local environment variable. This connection string may be found on Heroku either in the list of environment variables or in the details of the Postgres add-on. Run the ```env``` command to verify that the terminal session running the command ```npm run dev``` contains the proper environment variables. The same caveat applies to the Airtable API key and base ID, which need to be present on the local terminal session in order to run the Python script successfully.
 
 To run the Python script (part of the ETL process) python 3 and the following modules must be installed.
 (Please refer to platform-specific documentation to install Python 3 on your operating system)
