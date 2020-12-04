@@ -7,7 +7,7 @@ Run the following commands from Heroku CLI:
 
 Then, configure Heroku to deploy the main branch automatically from GitHub to the Heroku app.
 
-Next, create and assign a postgres instance to the Heroku app hosting the application. This step must also be done if creating additional apps which need to connect to the same database, and also if using preview apps. It can be performed from the command line with ```heroku addons:attach <postgres-instance-name> -a <app-name>```
+Next, create and assign a postgres instance to the Heroku app hosting the application. This step must also be done if creating additional apps which need to connect to the same database, and also each time a Preview App is generated from a pull request if that feature is enabled. It can be performed from the command line with ```heroku addons:attach <postgres-instance-name> -a <app-name>```
 
 Note that the database needs a one-time initialization prior to first use of the application. This is done by running the SQL script located in /config/create.sql. This script does NOT create the tables containing data, since those are created during the ETL process.
 
