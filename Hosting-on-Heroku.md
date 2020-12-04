@@ -1,6 +1,9 @@
 This application can be hosted on any suitable hosting service, though the original application is hosted on Heroku and the code is adjusted to accommodate the Heroku hosting environment. Slight adjustments may be required to host on a different platform.
 
 To begin, fork this application in GitHub and create a Heroku account and application.
+Run the following commands from Heroku CLI:
+```heroku buildpacks:set heroku/nodejs -a <name-of-app>```
+```heroku buildpacks:add --index 2 heroku/python -a <name-of-app>```
 
 Then, configure Heroku to deploy the main branch automatically from GitHub to the Heroku app.
 
