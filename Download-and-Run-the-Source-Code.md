@@ -25,7 +25,7 @@ Additionally, environment variables are required to run the server.
 To run the Python script (part of the ETL process) python 3 and the following modules must be installed.
 (Please refer to platform-specific documentation to install Python 3 on your operating system)
 
-NOTE: you may need to have postgres installed locally to install all of the python dependencies, however it does not need to be configured as a background service
+NOTE: you may need to have postgres installed locally and to have restarted the machine to install all of the python dependencies, however postgres does not need to be running or configured as a background service
 
 Recommended: install all packages at once: ```python3 -m pip install -r requirements.txt```
 (requirements.txt is located in the root of the rose-city-resource repository)
