@@ -32,7 +32,7 @@ Recommended: install all packages at once: ```python3 -m pip install -r requirem
 
 OR
 
-```python3 -m pip install psycopg2```
+```python3 -m pip install psycopg2-binary```
 
 ```python3 -m pip install airtable-python-wrapper```
 
