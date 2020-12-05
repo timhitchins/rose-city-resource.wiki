@@ -24,6 +24,7 @@ Additionally, environment variables are required to run the server.
 
 To run the Python script (part of the ETL process) python 3 and the following modules must be installed.
 (Please refer to platform-specific documentation to install Python 3 on your operating system)
+(You may need to have postgres installed locally to install psycopg2, however it does not need to be configured as a background service)
 
 ```python -m pip install psycopg2```
 
