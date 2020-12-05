@@ -31,13 +31,13 @@ Install all packages at once: ```python3 -m pip install -r requirements.txt```
 
 OR
 
-```python -m pip install psycopg2```
+```python3 -m pip install psycopg2```
 
-```python -m pip install airtable-python-wrapper```
+```python3 -m pip install airtable-python-wrapper```
 
-```python -m pip install pandas```
+```python3 -m pip install pandas```
 
-```python -m pip install geopy```
+```python3 -m pip install geopy```
 
 The following environment variables are required by the python script:
 
