@@ -26,7 +26,7 @@ To run the Python script (part of the ETL process) python 3 and the following mo
 (Please refer to platform-specific documentation to install Python 3 on your operating system)
 (You may need to have postgres installed locally to install psycopg2, however it does not need to be configured as a background service)
 
-Install all packages at once: ```python3 -m pip install -r requirements.txt```
+Recommended: install all packages at once: ```python3 -m pip install -r requirements.txt```
 (requirements.txt is located in the root of the rose-city-resource repository)
 
 OR
