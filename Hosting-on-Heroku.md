@@ -1,7 +1,7 @@
 This application can be hosted on any suitable hosting service, though the original application is hosted on Heroku and the code is adjusted to accommodate the Heroku hosting environment. Slight adjustments may be required to host on a different platform.
 
 To begin, fork this application in GitHub and create a Heroku account and application.
-Run the following commands from Heroku CLI:
+Run the following commands from Heroku CLI or use the web console to add build packs:
 ```heroku buildpacks:set heroku/nodejs -a <name-of-app>```
 ```heroku buildpacks:add --index 2 heroku/python -a <name-of-app>```
 
@@ -14,3 +14,6 @@ Note that the database needs a one-time initialization prior to first use of the
 There is currently no test data available to import into the database.
 
 This application contains an ETL feature that pulls in data from Airtable tables, and it does so in a way that is unique to Street Roots. Thus, the code for the ETL process will need to be adjusted to pull from a different set of Airtable tables or other source of data.
+
+If the need arises to rotate postgres credentials, run the following command:
+```heroku pg:credentials:rotate <DATABASE_NAME> -a <APP_NAME>```
