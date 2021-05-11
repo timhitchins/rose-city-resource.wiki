@@ -2,4 +2,4 @@ Rose City Resource Online is a collaboration between the [Mapping Action Collect
 
 In 2018, Street Roots formed a partnership with the Mapping Action Collective to make their resource guide available online, and the [online Rose City Resource Guide](https://rosecityresource.streetroots.org) is the result. 
 
-This project is on-going and open-source. The code is free to use under a [standard MIT license](https://github.com/timhitchins/rose-city-resource/blob/master/LICENSE.md). 
+This project is on-going and open-source. The code is free to use under a [MAC License](https://github.com/timhitchins/rose-city-resource/blob/master/LICENSE.md). 
